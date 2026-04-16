@@ -1,0 +1,197 @@
+/* --- styling navbar --- */
+.navbar {
+    position: sticky;
+    top: 0; /* Tambahkan ini agar sticky berfungsi */
+    z-index: 1020; /* Agar tidak tertutup konten lain */
+    background-color: var(--dark-bg) !important;
+    backdrop-filter: blur(10px); 
+    border-bottom: 3px solid var(--accent-color);
+}
+
+.navbar-brand {
+    font-family: 'Oswald', sans-serif;
+    letter-spacing: 2px;
+    color: var(--accent-color) !important;
+}
+
+.nav-link {
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase;
+    margin: 0 10px;
+    transition: 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--accent-color) !important;
+    transform: translateY(-2px);
+}
+
+/* --- stylng tombol --- */
+.btn-buy {
+    background-color: var(--dark-bg);
+    color: white;
+    border: 2px solid var(--dark-bg);
+    transition: 0.3s;
+}
+
+.btn-buy:hover {
+    background-color: var(--accent-color);
+    border-color: var(--accent-color);
+    color: #000;
+}
+
+/* --- stylng card prdct --- */
+.card-product {
+    border: none;
+    transition: all 0.3s ease;
+    background-color: #ffffff;
+}
+
+.card-product:hover {
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15) !important;
+    transform: translateY(-5px);
+}
+
+.card-product img {
+    height: 200px;
+    object-fit: contain; 
+    padding: 20px;
+}
+
+
+/* --- styling Footer --- */
+.main-footer {
+    background-color: var(--dark-bg);
+    padding: 60px 0 20px;
+    border-top: 3px solid var(--accent-color);
+}
+
+.footer-title {
+    font-family: 'Oswald', sans-serif;
+    color: var(--accent-color);
+    margin-bottom: 20px;
+    text-transform: uppercase;
+}
+
+.wa-link {
+    display: inline-flex;
+    align-items: center;
+    background-color: #25d366; 
+    color: white;
+    padding: 10px 20px;
+    border-radius: 50px;
+    text-decoration: none;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.wa-link:hover {
+    background-color: #128c7e;
+    color: white;
+    transform: translateY(-3px);
+    box-shadow: 0 5px 15px rgba(37, 211, 102, 0.3);
+}
+
+.copyright {
+    font-size: 0.9rem;
+    color: #888;
+    margin-top: 40px;
+    border-top: 1px solid #333;
+    padding-top: 20px;
+}
+
+.custom-underline {
+    width: 80px;
+    height: 4px;
+    background-color: var(--accent-color);
+    margin: 10px auto ; 
+    border-radius: 2px;
+}
+
+/* --- styling Contact --- */
+.contact-section {
+    /* padding: 20px 0; */
+    padding: 20px 0 80px 0;
+    background-color: #f8f9fa;
+}
+
+.contact-card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.contact-info-box {
+    background-color: var(--dark-bg);
+    color: white;
+    padding: 40px;
+    height: 100%;
+}
+
+.contact-icon {
+    font-size: 2rem;
+    color: var(--accent-color);
+    margin-bottom: 15px;
+}
+
+.map-container {
+    height: 100%;
+    min-height: 300px;
+}
+
+.map-container iframe {
+    width: 100%;
+    height: 100%;
+    border: 0;
+}
+
+/* --- About Section --- */
+.about-section {
+    padding: 100px 0;
+}
+
+.about-img {
+    position: relative;
+    z-index: 1;
+    border-radius: 5px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+.about-badge {
+    color: var(--accent-color);
+    font-weight: bold;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    display: block;
+    margin-bottom: 10px;
+}
+
+/* text */
+.text-accent {
+    color: var(--accent-color) !important;
+}
+
+.order-section {
+    padding: 80px 0;
+    background-color: #f4f4f4;
+}
+
+.order-card {
+    background: white;
+    padding: 40px;
+    border-radius: 15px;
+    border-top: 5px solid var(--accent-color);
+    box-shadow: 0 10px 30px rgba(0,0,0,0.05);
+}
+
+.form-label {
+    font-weight: bold;
+    font-family: 'Oswald', sans-serif;
+    color: var(--dark-bg);
+}
+
+.form-control:focus {
+    border-color: var(--accent-color);
+    box-shadow: 0 0 0 0.25rem rgba(255, 183, 3, 0.25);
+}
+

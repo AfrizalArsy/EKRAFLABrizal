@@ -1,0 +1,41 @@
+:root {
+    --accent-color: #ff9f1c;
+    --dark-bg: #121212;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    background-color: #f8f9fa;
+}
+
+
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Oswald', sans-serif;
+    text-transform: uppercase; /* Sekalian biar otomatis huruf besar semua */
+}
+
+
+
+
+
+/* Layout & Global Structures */
+.hero-wrapper {
+    position: relative;
+    overflow: hidden;
+}
+
+.text-accent{
+    color: var(--accent-color);
+}
+
+.hero-text-box {
+    padding: 20px;
+}
+
+/* Responsive Layout */
+@media (min-width: 768px) {
+    .hero-text-box {
+        padding: 50px;
+    }
+}
